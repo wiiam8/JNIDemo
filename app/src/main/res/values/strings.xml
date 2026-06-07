@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">JNIDemo</string>
+
+    <string name="title_lab">Développement Android avec JNI</string>
+    <string name="subtitle_lab">Java Native Interface avec C++</string>
+
+    <string name="label_hello">Résultat helloFromJNI</string>
+    <string name="label_factorial">Résultat factoriel</string>
+    <string name="label_reverse">Résultat inversion chaîne</string>
+    <string name="label_array">Résultat somme tableau</string>
+
+    <string name="button_run_tests">Relancer les tests JNI</string>
+</resources>
